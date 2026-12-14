@@ -15,15 +15,13 @@ This roadmap tracks what has already shipped and outlines the planned milestones
 - ✅ **Automatic NTP Clock & Timezones:** Background NTP sync with hardware clock save and timezone selector.
 - ✅ **SD Card Storage Management:** Color-coded segmented storage breakdown with Cover & OTA cache cleanup.
 - ✅ **Restyled XMB & 12 PSP Themes:** `xmb-menu-es-de`-inspired layout, `M PLUS 1p` (OFL) font, `SELECT`/`MENU` VSH shortcut everywhere, and 12 PSP monthly color themes in a scrolling Theme Store.
-- ✅ **New Logo & Selectable Bootscreens:** Handheld emblem as boot logo, launcher icon and website logo; five coldboot screens in *Store → Bootscreens*.
-- ✅ **Project Website & Screenshots:** GitHub Pages site and screenshots in the README and wiki.
 
 ---
 
 ## Short-Term Goals (`v0.43` – `v0.5.0`)
 
 ### 1. Real-Hardware Verification & Bug Fixes (`TG5050`)
-- Confirm the newest `v0.42` / `v0.42.1` features on real Trimui Smart Pro S hardware (in-game PortalOS volume bar, volume keys & headphone switching, background MTP toggle, NTP clock/timezone sync, and live OTA updates — the update from v0.42 to v0.42.1 failed for one tester; `PortalOS/ota.log` now records why), and the SD resize fix for large cards.
+- Confirm the newest `v0.42` / `v0.42.1` features on real Trimui Smart Pro S hardware (in-game PortalOS volume bar, volume keys & headphone switching, background MTP toggle, NTP clock/timezone sync, and live OTA updates).
 - Fine-tune **PPSSPP 2.0 (SDL3 / Mali-G57 KMSDRM)** performance, audio latency, and controller edge cases.
 - Polish Wi-Fi, Bluetooth, and UI edge cases reported by testers.
 
@@ -44,12 +42,15 @@ This roadmap tracks what has already shipped and outlines the planned milestones
 PortalOS targets **horizontal 16:9 ARM Linux handhelds** with solid PSP emulation capability (no x86 PC handhelds, no 4:3-only devices, and no Android-only devices without Linux boot).
 
 ### Tier 1 — Primary Linux 16:9 Targets
-1. **Trimui Smart Pro (`TG5040` / Allwinner A133P — 4.96" `1280×720` 16:9)** *(Top Priority)*
+1. **Trimui Smart Pro (`TG5040` / Allwinner A133P — 4.96" `1280×720` 16:9)** *(First Port)*
    - Nearly identical Trimui ecosystem to the Smart Pro S (`TG5050`), same `1280×720` aspect ratio and PSP form factor, lowest porting effort and large community.
    - Separate `TG5040` build target & clearly named SD images/OTA bundles so `TG5040` and `TG5050` can never be mixed up.
-2. **Powkiddy X55 & Powkiddy RGB10 Max 3 (`RK3566` — 5.5" / 5.0" `1280×720` 16:9)**
+2. **Anbernic RG Vita Pro (`Rockchip RK3576` — 5.5" `1920×1080` 16:9)** *(Flagship `v1.0` Milestone)*
+   - Official 64-bit Linux SD dual-boot (zero brick risk alongside Android 14), PS Vita silhouette, 4 GB RAM, Wi-Fi 6, Bluetooth 5.2, and RGB Hall-effect sticks.
+   - Runs virtually 100% of the PSP library at 3×–4× Full HD (`1920×1080` scales cleanly from PortalOS's 16:9 GLES2 layout).
+3. **Powkiddy X55 & Powkiddy RGB10 Max 3 (`RK3566` — 5.5" / 5.0" `1280×720` 16:9)**
    - Mature mainline Linux / ROCKNIX platform with exact `1280×720` displays and strong PortMaster support; one shared RK3566 port covers both devices.
-3. **Powkiddy RGB10 Max 3 Pro (`Amlogic A311D` — 5.0" `854×480` 16:9)**
+4. **Powkiddy RGB10 Max 3 Pro (`Amlogic A311D` — 5.0" `854×480` 16:9)**
    - Significantly faster PSP performance than RK3566/A133P; requires clean UI scaling to `854×480`.
 
 ### Tier 2 — Long-Term Linux Dual-Boot Targets (High-End PSP Power)
