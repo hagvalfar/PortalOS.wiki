@@ -15,13 +15,15 @@ This roadmap tracks what has already shipped and outlines the planned milestones
 - ✅ **Automatic NTP Clock & Timezones:** Background NTP sync with hardware clock save and timezone selector.
 - ✅ **SD Card Storage Management:** Color-coded segmented storage breakdown with Cover & OTA cache cleanup.
 - ✅ **Restyled XMB & 12 PSP Themes:** `xmb-menu-es-de`-inspired layout, `M PLUS 1p` (OFL) font, `SELECT`/`MENU` VSH shortcut everywhere, and 12 PSP monthly color themes in a scrolling Theme Store.
+- ✅ **New Logo & Selectable Bootscreens:** Handheld emblem as boot logo, launcher icon and website logo; five coldboot screens in *Store → Bootscreens*.
+- ✅ **Project Website & Screenshots:** GitHub Pages site and screenshots in the README and wiki.
 
 ---
 
 ## Short-Term Goals (`v0.43` – `v0.5.0`)
 
 ### 1. Real-Hardware Verification & Bug Fixes (`TG5050`)
-- Confirm the newest `v0.42` / `v0.42.1` features on real Trimui Smart Pro S hardware (in-game PortalOS volume bar, volume keys & headphone switching, background MTP toggle, NTP clock/timezone sync, and live OTA updates).
+- Confirm the newest `v0.42` / `v0.42.1` features on real Trimui Smart Pro S hardware (in-game PortalOS volume bar, volume keys & headphone switching, background MTP toggle, NTP clock/timezone sync, and live OTA updates — the update from v0.42 to v0.42.1 failed for one tester; `PortalOS/ota.log` now records why), and the SD resize fix for large cards.
 - Fine-tune **PPSSPP 2.0 (SDL3 / Mali-G57 KMSDRM)** performance, audio latency, and controller edge cases.
 - Polish Wi-Fi, Bluetooth, and UI edge cases reported by testers.
 
