@@ -82,9 +82,10 @@ See **[docs/PATCHNOTES.md](https://github.com/hagvalfar/PortalOS/blob/main/docs/
 4. **[Theme Creation Guide](Theme-Creation-Guide)** — Creating custom `.ptheme` packs (`theme.json`), wave colors, local testing, and publishing to the Theme Store.
 5. **[App Store & App Packaging](App-Store-and-Packaging)** — Installing PortMaster, RetroArch, Moonlight, Grout, PICO-8, Cheat Downloader, FTP/SSH servers & more, plus packaging your own apps and `.pak.zip` bundles.
 6. **[PortalOS Sync](PortalOS-Sync)** — Sync PSP saves, music, pictures, themes & ROMs between two PortalOS handhelds over Wi-Fi, USB-C (`HOST` ↔ `DC`), or a USB flash drive.
-7. **[Building from Source](Building-from-Source)** — Ubuntu PC preview, Docker TG5050/TG5040 cross-compilation, building PPSSPP v2.0 (SDL3), building SD images, and troubleshooting with `portal.log`.
-8. **[Roadmap](Roadmap)** — Milestones to `v1.0`: release pipeline, everyday comfort features and the Trimui Smart Pro (`TG5040`) port.
-9. **[Credits & Sources](Credits-and-Sources)** — Upstream open-source repositories, credits, and AI-assisted development note.
+7. **[mkxp-z (RPG Maker XP/VX)](MKXP-Z)** — Run RPG Maker XP, VX & VX Ace games natively with OpenGL ES 2.0, RTP support, and direct *Game*-tab integration.
+8. **[Building from Source](Building-from-Source)** — Ubuntu PC preview, Docker TG5050/TG5040 cross-compilation, building PPSSPP v2.0 (SDL3), building SD images, and troubleshooting with `portal.log`.
+9. **[Roadmap](Roadmap)** — Milestones to `v1.0`: `TG5050`, `TG5040`, and the Trimui Brick (`TG3040`) Brick Edition.
+10. **[Credits & Sources](Credits-and-Sources)** — Upstream open-source repositories, credits, and AI-assisted development note.
 
 ---
 

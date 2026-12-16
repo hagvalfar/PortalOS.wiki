@@ -48,6 +48,7 @@ Community feedback, bug reports, translations and pull requests are always welco
 - ✅ **PortMaster and ports** (`v0.45.5`–`v0.45.7`): installed ports start from *Game*, MENU ends them, PortMaster in a PortalOS theme.
 - ✅ **Cheat Downloader** (`v0.50.1` / App Store): one-click PSP `cheat.db` updater.
 - ✅ **PortalOS Sync** (`main` / App Store): native device-to-device (Wi-Fi auto-discovery & USB-C `HOST`↔`DC`) and USB-drive sync for Music, Photos, Saves, and ROMs (see [PortalOS Sync](PortalOS-Sync)).
+- ✅ **mkxp-z (`v2.4.2` / App Store):** standalone native `aarch64` OpenGL ES 2.0 player for RPG Maker XP, VX & VX Ace (`RGSS 1/2/3`) with static Ruby 3.1, OpenAL-Soft, RTP support, and direct *Game*-tab integration (see [mkxp-z](MKXP-Z)).
 
 **Known issue:** switching audio automatically between speaker and headphones still needs work.
 
