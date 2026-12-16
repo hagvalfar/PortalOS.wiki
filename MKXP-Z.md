@@ -1,6 +1,10 @@
 # mkxp-z (RPG Maker XP / VX / VX Ace)
 
-**mkxp-z** is a native, hardware-accelerated (`OpenGL ES 2.0`) **RPG Maker XP, VX, and VX Ace (RGSS 1 / 2 / 3)** player available directly in the PortalOS App Store for both the **Trimui Smart Pro (`TG5040`)** and **Trimui Smart Pro S (`TG5050`)**.
+**mkxp-z** is a native, hardware-accelerated (`OpenGL ES 2.0`) **RPG Maker XP, VX, and VX Ace (RGSS 1 / 2 / 3)** player available directly in the PortalOS App Store for **Trimui Smart Pro S (`TG5050`)**, **Trimui Smart Pro (`TG5040`)**, and **Trimui Brick (`TG3040`)**.
+
+![mkxp-z Standalone for PortalOS](https://raw.githubusercontent.com/hagvalfar/PortalOS/main/docs/img/mkxp-z-overview.png)
+
+> **Looking for games?** Install the **[RPG Maker Game Catalog](RPG-Maker-Catalog)** from the PortalOS App Store to browse and download 25 curated RPG Maker XP/VX/Ace games (including popular Pokémon Essentials fangames & classic JRPGs/horror hits) directly onto your SD card!
 
 Unlike heavier emulation layers, the PortalOS package ships a standalone `aarch64` binary of **mkxp-z `2.4.2`** with static **Ruby 3.1** and **OpenAL-Soft 1.23.1** (`GLIBC_2.28` compatible) tuned for Trimui handhelds with crisp pixel scaling and gamepad support.
 

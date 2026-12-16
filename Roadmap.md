@@ -19,12 +19,14 @@ Community feedback, bug reports, translations and pull requests are always welco
 
 ---
 
-## Done (`v0.2.1` → `v0.50.1` & `main`)
+## Done (`v0.2.1` → `v0.51.0`)
 
-### Core OS & Hardware (`TG5050` & `TG5040`)
-- ✅ **Trimui Smart Pro S (`TG5050`) & Trimui Smart Pro (`TG5040`) support** (`v0.50.0`): dedicated build targets, SD images, OTA packages, A133P / PowerVR GE8300 support, fanless VSH/Settings on `TG5040`, and tuned PPSSPP defaults.
+### Core OS & Hardware (`TG5050`, `TG5040` & `TG3040`)
+- ✅ **Trimui Brick (`TG3040`) Brick Edition** (`v0.51.0`): 4:3 (`1024×768`) viewport, classic multi-system retro library (`GB`, `GBC`, `GBA`, `NES`, `SNES`, `PSX`, `MD`, `MS`, `GG`, `SEGACD`, `AMIGA`, `PCE`, `ARCADE`) via RetroArch (`launch_retro.sh`), pre-installed **PortMaster**, optional PPSSPP, and dedicated `TG3040` SD image & BusyBox-verified OTA.
+- ✅ **Trimui Smart Pro S (`TG5050`) & Trimui Smart Pro (`TG5040`) support** (`v0.50.0`): dedicated build targets, SD images, OTA packages, A133P / PowerVR GE8300 support, fanless VSH/Settings on `TG5040`/`TG3040`, and tuned PPSSPP defaults.
 - ✅ **Two PSP editions:** stock PPSSPP 1.19.3 (SDL2) and cross-compiled PPSSPP 2.0 (static SDL3, Mali-G57 KMSDRM / PowerVR).
-- ✅ **PPSSPP Performance Tuning** (`main`): GPU devfreq boost, **Quality / Balanced / Max Speed** presets in VSH & Settings, and a PPSSPP Profiles catalog.
+- ✅ **PPSSPP Performance Tuning** (`v0.51.0`): GPU devfreq boost, **Quality / Balanced / Max Speed** presets in VSH & Settings, and **PPSSPP Game Profiles** in the App Store.
+- ✅ **Retro-inspired Bootlogos** (`v0.51.0`): redesigned 24-bit BMP bootlogos for `TG3040` (4:3 Brick Edition), `TG5040` (16:9), and `TG5050` (16:9) with CRT scanlines, classic retro color stripes, and automatic stock backup.
 - ✅ **SD card auto-resize**, including 256 GB cards, with a themed PortalOS resize UI.
 - ✅ **Audio, volume keys and in-game volume bar** in PortalOS style, FN mute, inverted ALSA mixer handling on `TG5040`.
 - ✅ **USB file transfer (MTP)** in the background while PortalOS keeps running.
@@ -37,7 +39,7 @@ Community feedback, bug reports, translations and pull requests are always welco
 - ✅ **Restyled XMB**, M PLUS 1p font, VSH menu, 12 PSP monthly themes in the Theme Store.
 - ✅ **Fast boot with large libraries** (`v0.45.1`–`v0.45.3`): first frame under 1 s, background library scan, boot log, crash restart, power-cut-safe settings.
 - ✅ **Everyday comfort** (`v0.50.0`): recently played, favorites, playtime tracking, `.cso` title & cover metadata, brightness hotkeys (`START + Vol+/Vol−`), in-UI game/port/music deletion, music search & sort.
-- ✅ **Native streaming Music Player & Visualizers** (`v0.50.1`): 64-bit-safe native `.m4a` (AAC-LC), `.flac`, `.mp3` streaming (`dr_mp3`, `dr_flac`, `minimp4`+`maac`) + `.ogg`/`.wav`, plus 5 real-time audio-reactive visualizers (24-band spectrum & oscilloscope).
+- ✅ **DAP Music Player & Visualizers** (`v0.50.1`–`v0.51.0`): 64-bit-safe native `.m4a` (AAC-LC), `.flac`, `.mp3` streaming (`dr_mp3`, `dr_flac`, `minimp4`+`maac`) + `.ogg`/`.wav`, 5 real-time audio-reactive visualizers, **5-preset Software EQ**, **Seek ±10s**, **Repeat / Shuffle auto-advance**, and **DAP Screen-Off / Pocket Hold Mode** (see [DAP Music Player](DAP-Music-Player)).
 - ✅ **Storage management** with cover and OTA cache cleanup.
 - ✅ **Logo, selectable bootscreens & reversible power-on bootlogo** (replaces the stock TRIMUI logo with automatic backup).
 - ✅ **Translations in per-language files** (`v0.44`): 8 languages, translatable without touching C++.
@@ -47,26 +49,20 @@ Community feedback, bug reports, translations and pull requests are always welco
 - ✅ **App Store with its own package format** (`v0.45`): catalog repository, fullscreen apps and background services, updates, autostart, per-app logs (RetroArch, PortMaster, Moonlight, PICO-8, Syncthing, file servers, and more).
 - ✅ **PortMaster and ports** (`v0.45.5`–`v0.45.7`): installed ports start from *Game*, MENU ends them, PortMaster in a PortalOS theme.
 - ✅ **Cheat Downloader** (`v0.50.1` / App Store): one-click PSP `cheat.db` updater.
-- ✅ **PortalOS Sync** (`main` / App Store): native device-to-device (Wi-Fi auto-discovery & USB-C `HOST`↔`DC`) and USB-drive sync for Music, Photos, Saves, and ROMs (see [PortalOS Sync](PortalOS-Sync)).
+- ✅ **PortalOS Sync** (`v0.51.0` / App Store): native device-to-device (Wi-Fi auto-discovery & USB-C `HOST`↔`DC`) and USB-drive sync for Music, Photos, Saves, and ROMs (see [PortalOS Sync](PortalOS-Sync)).
 - ✅ **mkxp-z (`v2.4.2` / App Store):** standalone native `aarch64` OpenGL ES 2.0 player for RPG Maker XP, VX & VX Ace (`RGSS 1/2/3`) with static Ruby 3.1, OpenAL-Soft, RTP support, and direct *Game*-tab integration (see [mkxp-z](MKXP-Z)).
+- ✅ **EasyRPG Player (`v0.8.1.1` / App Store):** standalone native `aarch64` (`GLIBC_2.17`) RPG Maker 2000 & 2003 player with FmMidi, OGG/WAV, RTP support, and direct *Game*-tab integration (see [EasyRPG](EasyRPG)).
+- ✅ **RPG Maker Game Catalog (`v1.0.0` / App Store):** 65 curated, deduplicated RPG Maker games (25 XP/VX/Ace Pokémon fangames & classics + 20 German & 20 English RM2k/2k3 classics) with 1-click download & auto-install (see [RPG Maker Game Catalog](RPG-Maker-Catalog)).
 
 **Known issue:** switching audio automatically between speaker and headphones still needs work.
 
 ---
 
-## In Progress — Trimui Brick (`TG3040`) Brick Edition
+## Next Up — Brick UI Polish & `v0.7` – `v0.9` Beta
 
-Currently under active development for the next major milestone:
-
-- 🚧 **New 4:3 (`1024×768`) PortalOS XMB-Brick UI:** redesigned natively for the 3.2" 4:3 display with larger thumb-friendly fonts, a horizontal System Bar, vertical game list on the left, and a 4:3 cover-art preview card on the right.
-- 🚧 **Classic retro systems focus:** out-of-the-box multi-system library (`GB`, `GBC`, `GBA`, `NES`, `SNES`, `PSX`, `MD`, `SMS`, `GG`, `SCD`, `AMIGA`, `PCE`, `ARCADE`) launched via RetroArch (`ra64.trimui` + Libretro cores).
-- 🚧 **PPSSPP optional via App Store:** not pre-installed on `TG3040` (PPSSPP settings stay hidden unless installed), available as an optional App Store package with Brick-tuned config.
-- 🚧 **PortMaster pre-installed:** bundled directly in the `TG3040` SD image so PortMaster is ready out of the box.
-- 🚧 **Enhanced Music Player (DAP Mode):** built for using the Brick as a pocket Digital Audio Player:
-  - Screen-off / pocket playback with hardware hold lock (FN switch) while volume and media keys (`F1`/`F2`) stay active.
-  - Folder / album / artist browsing with ID3/FLAC/M4A metadata tags and album art (`cover.jpg` & embedded art).
-  - Seek/scrubbing, shuffle & repeat modes, `.m3u` playlists, sleep timer, resume from last position, and software EQ presets.
-- 🚧 **New retro-inspired Bootlogos:** redesigned 4:3 retro-inspired `bootlogo.bmp` for the Brick (and matching retro-inspired bootlogos for `TG5040`/`TG5050`), with automatic stock backup.
+- 🚧 **Hardware verification on a real Trimui Brick (`TG3040`):** verify 4:3 scaling, FN switch hold mapping, audio & Wi-Fi on real Brick hardware.
+- 🚧 **Optional PPSSPP App Store package (`ppsspp-powervr`):** installable PPSSPP for Brick users who want PSP on demand.
+- 🚧 **DAP library extras:** `.m3u` playlist support, sleep timer, and resume-from-last-position persistence.
 
 ---
 
